@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jogo da Velha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Jogo da Velha</h1>
+
+    <div id="preCadastro">
+      <label>
+        Nome do Jogador 1 (X):
+        <input type="text" id="player1" placeholder="Jogador X" />
+      </label>
+      <br /><br />
+      <label>
+        Nome do Jogador 2 (O):
+        <input type="text" id="player2" placeholder="Jogador O" />
+      </label>
+      <br /><br />
+      <button id="startGame">Iniciar Jogo</button>
+    </div>
+
+    <div id="gameArea" style="display:none;">
+      <div id="board" class="board"></div>
+      <div id="status" class="status"></div>
+      <button id="reset" class="reset-button">Reiniciar Jogo</button>
+    </div>
+  </div>
+
+  <div id="scorePanel" class="score-panel" style="display:none;">
+    <h2>Placar</h2>
+    <p><span id="scoreXName">X</span> (<span class="player-symbol">X</span>): <span id="scoreX">0</span></p>
+    <p><span id="scoreOName">O</span> (<span class="player-symbol">O</span>): <span id="scoreO">0</span></p>
+    <p>Empates: <span id="scoreDraw">0</span></p>
+    <button id="resetScore" class="reset-score-button">Resetar Placar</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
